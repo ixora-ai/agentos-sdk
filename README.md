@@ -777,6 +777,14 @@ All resource operations are accessed via namespaced properties:
 - `client.knowledge` - Knowledge base operations
 - `client.traces` - Trace retrieval
 - `client.metrics` - Metrics retrieval
+- `client.models` - Models the instance serves
+- `client.registry` - Registered components
+- `client.components` - Stored component versions
+- `client.approvals` - Approval requests
+- `client.schedules` - Cron schedules
+- `client.evals` - Evaluation runs
+- `client.database` - Database migrations
+- `client.auth` - API keys and connections
 
 ### Common Methods
 
