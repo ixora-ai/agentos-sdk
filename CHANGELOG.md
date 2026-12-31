@@ -7,6 +7,12 @@ This project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Fixed
+
+- `sessions.list({ name })` filters by session name. It sent `name`, which
+  AgentOS ignores, so the list came back unfiltered; it now sends
+  `session_name`.
+
 ## [0.9.1] - 2026-12-02
 
 ### Changed

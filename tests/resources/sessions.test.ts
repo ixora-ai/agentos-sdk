@@ -106,7 +106,7 @@ describe("SessionsResource", () => {
 
       expect(requestSpy).toHaveBeenCalledWith(
         "GET",
-        "/sessions?name=My+Session",
+        "/sessions?session_name=My+Session",
       );
     });
 
