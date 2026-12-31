@@ -173,7 +173,7 @@ export class SessionsResource {
       params.append("user_id", options.userId);
     }
     if (options?.name !== undefined) {
-      params.append("name", options.name);
+      params.append("session_name", options.name);
     }
     if (options?.page !== undefined) {
       params.append("page", String(options.page));
